@@ -24,12 +24,13 @@ jobs:
           ref: main
           fetch-depth: 0
 
+      # Five stats at 20px spacing and three compact language rows both render at 165px.
       - uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
         with:
           card: stats
           core_version: '2.3.1'
           fail_on_error: true
-          options: 'username=bx-h&bg_color=F6F2E9&title_color=AB4620&text_color=1F1E1C&icon_color=C95A2E&border_color=E1C4AC&border_radius=16&card_width=400&disable_animations=true&show_icons=true&hide_rank=true'
+          options: 'username=bx-h&bg_color=F6F2E9&title_color=AB4620&text_color=1F1E1C&icon_color=C95A2E&border_color=E1C4AC&border_radius=16&card_width=400&disable_animations=true&show_icons=true&hide_rank=true&line_height=20&custom_title=bx-h%27s%20GitHub%20Stats'
           path: profile/stats.svg
 
       - uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
@@ -37,7 +38,7 @@ jobs:
           card: top-langs
           core_version: '2.3.1'
           fail_on_error: true
-          options: 'username=bx-h&bg_color=F6F2E9&title_color=AB4620&text_color=1F1E1C&icon_color=C95A2E&border_color=E1C4AC&border_radius=16&card_width=400&disable_animations=true&layout=compact&langs_count=8'
+          options: 'username=bx-h&bg_color=F6F2E9&title_color=AB4620&text_color=1F1E1C&icon_color=C95A2E&border_color=E1C4AC&border_radius=16&card_width=400&disable_animations=true&layout=compact&langs_count=6'
           path: profile/top-langs.svg
 
       - uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3.5.0
@@ -46,6 +47,16 @@ jobs:
           outputs: |
             profile/snake.svg?color_snake=#47877F&color_dots=#F2E6D6,#F4C398,#EA9462,#C95A2E,#913C1D
             profile/snake-dark.svg?palette=github-dark&color_snake=#79CBBF&color_dots=#332E29,#8C482C,#C95A2E,#EF955A,#FFD0A0
+
+      - name: Check card dimensions
+        shell: python
+        run: |
+          from xml.etree import ElementTree
+
+          for card in ("stats", "top-langs"):
+              svg = ElementTree.parse(f"profile/{card}.svg").getroot()
+              if svg.get("viewBox") != "0 0 400 165":
+                  raise SystemExit(f"Unexpected {card} viewBox: {svg.get('viewBox')}")
 
       - name: Publish generated images
         run: |
