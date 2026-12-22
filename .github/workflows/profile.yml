@@ -29,7 +29,7 @@ jobs:
           card: stats
           core_version: '2.3.1'
           fail_on_error: true
-          options: 'username=bx-h&bg_color=FFF5F7&title_color=B83A70&text_color=6B5B73&icon_color=E8739E&border_color=F5D0E0&border_radius=16&card_width=400&disable_animations=true&show_icons=true&hide_rank=true'
+          options: 'username=bx-h&bg_color=F6F2E9&title_color=AB4620&text_color=1F1E1C&icon_color=C95A2E&border_color=E1C4AC&border_radius=16&card_width=400&disable_animations=true&show_icons=true&hide_rank=true'
           path: profile/stats.svg
 
       - uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
@@ -37,15 +37,15 @@ jobs:
           card: top-langs
           core_version: '2.3.1'
           fail_on_error: true
-          options: 'username=bx-h&bg_color=FFF5F7&title_color=B83A70&text_color=6B5B73&icon_color=E8739E&border_color=F5D0E0&border_radius=16&card_width=400&disable_animations=true&layout=compact&langs_count=8'
+          options: 'username=bx-h&bg_color=F6F2E9&title_color=AB4620&text_color=1F1E1C&icon_color=C95A2E&border_color=E1C4AC&border_radius=16&card_width=400&disable_animations=true&layout=compact&langs_count=8'
           path: profile/top-langs.svg
 
       - uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3.5.0
         with:
           github_user_name: bx-h
           outputs: |
-            profile/snake.svg?color_snake=#7CC7A8&color_dots=#F6EAF1,#F7C3D8,#F196BC,#E8739E,#B83A70
-            profile/snake-dark.svg?palette=github-dark&color_snake=#7CC7A8&color_dots=#332939,#854364,#C25D8D,#EF8CBA,#FFC2D7
+            profile/snake.svg?color_snake=#47877F&color_dots=#F2E6D6,#F4C398,#EA9462,#C95A2E,#913C1D
+            profile/snake-dark.svg?palette=github-dark&color_snake=#79CBBF&color_dots=#332E29,#8C482C,#C95A2E,#EF955A,#FFD0A0
 
       - name: Publish generated images
         run: |

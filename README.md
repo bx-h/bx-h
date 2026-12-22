@@ -7,9 +7,9 @@
 - 🌱 I collect notes and automate the steps I keep repeating.
 - 🔎 I review the plan first, then verify each small change.
 
-[![Blog](https://img.shields.io/badge/Blog-B83A70?style=flat&logo=hugo&logoColor=white)](https://www.hbx-happy.com/)
-[![GitHub](https://img.shields.io/badge/GitHub-6B5B73?style=flat&logo=github&logoColor=white)](https://github.com/bx-h)
-![Profile views](https://komarev.com/ghpvc/?username=bx-h&color=E8739E&style=flat)
+[![Blog](https://img.shields.io/badge/Blog-AB4620?style=flat&logo=hugo&logoColor=white)](https://www.hbx-happy.com/)
+[![GitHub](https://img.shields.io/badge/GitHub-1F1E1C?style=flat&logo=github&logoColor=white)](https://github.com/bx-h)
+![Profile views](https://komarev.com/ghpvc/?username=bx-h&color=C95A2E&style=flat)
 
 ### Featured
 
