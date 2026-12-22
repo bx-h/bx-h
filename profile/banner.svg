@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220" width="1000" height="220" role="img" aria-labelledby="intro">
+  <title id="intro">Hi, I'm bx-h • Agent workflows, developer tools and review-first engineering</title>
+  <defs>
+    <linearGradient id="sky" x2="1" y2=".6">
+      <stop stop-color="#FFF5F7"/><stop offset="1" stop-color="#F3ECFF"/>
+    </linearGradient>
+    <filter id="soft" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="26"/></filter>
+    <path id="spark" d="M0 -15 Q2 -2 12 0 Q2 2 0 15 Q-2 2 -12 0 Q-2 -2 0 -15"/>
+    <clipPath id="frame"><rect width="1000" height="220" rx="16"/></clipPath>
+  </defs>
+  <style>
+    text { font-family: 'Trebuchet MS', sans-serif }
+    .glow { animation: float 7s ease-in-out infinite alternate }
+    .stars { animation: shine 2s ease-in-out infinite alternate }
+    .line { opacity: 0; animation: cycle 12s infinite }
+    .first { opacity: 1 }
+    .second { animation-delay: 4s }
+    .third { animation-delay: 8s }
+    @keyframes cycle { 0%,27% { opacity: 1 } 33.33%,94% { opacity: 0 } 100% { opacity: 1 } }
+    @keyframes shine { to { opacity: .35 } }
+    @keyframes float { to { transform: translate(36px,-22px) } }
+    @media (prefers-reduced-motion: reduce) { .glow,.stars,.line { animation: none } }
+  </style>
+  <g clip-path="url(#frame)">
+    <rect width="1000" height="220" fill="url(#sky)"/>
+    <g class="glow" opacity=".23" filter="url(#soft)">
+      <circle cx="42" cy="200" r="90" fill="#E8739E"/>
+      <circle cx="580" cy="10" r="80" fill="#7CC7A8"/>
+      <circle cx="850" cy="150" r="95" fill="#E8739E"/>
+    </g>
+  </g>
+  <g class="stars" fill="#E8739E">
+    <use href="#spark" x="62" y="61"/><use href="#spark" x="590" y="135"/>
+    <use href="#spark" x="941" y="90"/><circle cx="547" cy="66" r="5"/>
+  </g>
+  <g fill="#7CC7A8">
+    <use href="#spark" x="675" y="70"/><use href="#spark" x="490" y="43"/>
+    <circle cx="640" cy="162" r="6"/><circle cx="917" cy="44" r="5"/>
+  </g>
+  <text x="105" y="105" font-size="68" font-weight="bold" fill="#6B5B73">Hi, I'm <tspan fill="#B83A70">bx-h</tspan></text>
+  <g font-size="33" fill="#6B5B73">
+    <text class="line first" x="108" y="158">I build agent workflows.</text>
+    <text class="line second" x="108" y="158">I make developer tools.</text>
+    <text class="line third" x="108" y="158">Review first. Then build.</text>
+  </g>
+  <ellipse cx="805" cy="189" rx="130" ry="10" fill="#6B5B73" opacity=".12"/>
+  <g stroke="#6B5B73" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path fill="#fffdfa" d="M738 81 L741 36 Q742 24 753 31 L787 51 Q806 47 828 51 L864 30 Q874 25 875 38 L878 82 C913 171 702 171 738 81Z"/>
+    <path stroke="none" fill="#E8739E" opacity=".55" d="M751 63 L752 42 770 55Z M847 55 L864 42 865 63Z"/>
+    <path d="M778 86v6 M838 86v6 M797 96q5 9 11 0q6 9 11 0" fill="none"/>
+    <g stroke="none" fill="#E8739E" opacity=".6">
+      <ellipse cx="762" cy="100" rx="10" ry="5"/><ellipse cx="854" cy="100" rx="10" ry="5"/>
+    </g>
+    <path d="M746 91l-22 -5m22 15l-22 4m146 -14l22 -5m-22 15l22 4"/>
+    <path fill="#7CC7A8" d="M736 180l-12 -54q-1 -8 8 -8h152q9 0 8 8l-12 54Z"/>
+    <path fill="#fffdfa" d="M710 178h196q0 11 -14 11H724q-14 0 -14 -11Z"/>
+    <path d="M791 141l10 8 -10 8m17 0h15" stroke="#fff" fill="none"/>
+  </g>
+</svg>
